@@ -1,8 +1,8 @@
 # cyber-journal
 My weekly cybersecurity learning journey, practical labs, tools, notes, and projects.
-## 8. What Security Work Really Is
+## 1. What Security Work Really Is
 
-Cybersecurity has different areas:
+.Cybersecurity has different areas:
 
 - **Offensive Security:** Finding weaknesses through authorized security testing.
 - **Defensive Security:** Monitoring systems and protecting them from attacks.
@@ -10,7 +10,7 @@ Cybersecurity has different areas:
 - **Governance:** Creating security policies and managing risks.
 - **AI Security:** Protecting AI systems and their data.
 
-## 9. Law and Written Permission
+## 2. Law and Written Permission
 
 Ethical hacking must follow legal rules.
 
@@ -19,7 +19,7 @@ Ethical hacking must follow legal rules.
 - **Responsible Disclosure:** Reporting security vulnerabilities safely.
 - **Safe Harbour:** Protection offered to good-faith security researchers under defined conditions.
 
-## 10. CIA Triad
+## 3. CIA Triad
 
 Three important goals of information security:
 
@@ -27,7 +27,7 @@ Three important goals of information security:
 - **Integrity:** Data should remain accurate and trustworthy.
 - **Availability:** Systems and information should be accessible when needed.
 
-## 11. How to Ask Good Technical Questions
+## 4. How to Ask Good Technical Questions
 
 - Search for the problem first.
 - Explain what you are trying to do.
@@ -35,7 +35,7 @@ Three important goals of information security:
 - Provide the exact error message.
 - Explain the expected result.
 
-## 12. Protect Yourself First
+## 5. Protect Yourself First
 
 Basic personal security practices:
 
@@ -44,7 +44,7 @@ Basic personal security practices:
 - **Software Updates:** Fix security bugs and vulnerabilities.
 - **Backups:** Keep copies of important files for recovery.
 
-## 13. Weekly Learning Summary
+## 6. Weekly Learning Summary
 
 This week, I learned cybersecurity fundamentals, different security domains, ethical hacking rules, the CIA Triad, documentation techniques, troubleshooting methods, and personal security practices.
 
